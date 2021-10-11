@@ -5,7 +5,7 @@ Welcome to the LightPath CDN wiki!
 Take a look around and feel free to open an issue if you have any questions.
 
 ## What is LightPath?
-LightPath is CDN, content delivery network, based on Nginx. The core functionality is written in Lua and integrates with Nginx via the [Lua module](https://github.com/openresty/lua-nginx-module). LightPath comes with a dashboard and API that allow you to easily manage your websites and edge servers.
+LightPath is a CDN, content delivery network, based on Nginx. The core functionality is written in Lua and integrates with Nginx via the [Lua module](https://github.com/openresty/lua-nginx-module). LightPath comes with a dashboard and API that allow you to easily manage your websites and edge servers.
 
 LightPath allows you to easily operate your own CDN. It let's you easily configure edge caching rules and implement security features such as rate limiting, captcha, hot linking protection, edge rules, and more.
 
