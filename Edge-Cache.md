@@ -28,6 +28,7 @@ Clear items from edge cache forcing requests to be forwarded to the origin
 ### Cache TTL
 The amount of time a cache item should be stored on an edge server
 
+* **Store cache for x amount of time** - 30 minutes, 1 hour, 2 hours, 3 hours, 4 hours, 5 hours, 8 hours, 12 hours, 16 hours, 20 hours, 1 day
 * **Bypass Cache** - Bypass edge cache and pull from origin
 * **Respect Origin** - Use cache-control headers from origin 
 
