@@ -5,20 +5,24 @@ Caching helps you speed up your website by saving responses and serving it direc
 
 ## What to cache?
 
-## Purge Cache
+
+## Options
+You can change these options on the dashboard under "Cache" or through the API at `PUT - /v1/zones/:id/cache`
+
+### Purge Cache
 Clear items from edge cache forcing requests to be forwarded to the origin
 
 * **Custom Purge** - Purge specific items using URLs
 * **Purge All** - Purge all items in zone from edge cache 
 
-## Cache TTL
+### Cache TTL
 The amount of time a cache item should be stored on an edge server
 
 * **Bypass Cache** - Bypass edge cache and pull from origin
 * **Respect Origin** - Use cache-control headers from origin 
 
-## Sorted Query String
+### Sorted Query String
 Sort query strings alphabetically, allowing files with different query string orders to be treated the same 
 
-## Strip Cookies
+### Strip Cookies
 Removes the `set-cookie` header from origin server 
