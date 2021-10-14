@@ -4,7 +4,7 @@ Edge caching is handled via Nginx's built in HTTP caching.
 Caching helps you speed up your website by saving responses and serving it directly from disk and memory. It also helps you handle high traffic loads and in some cases fight DDoS attacks. Nginx will almost always be able to serve more requests than your application because it does not have to perform any logic to generate responses.
 
 ## What to cache?
-The most commonly cached items are static content such as images, videos, css, etc. These are perfect for caching because its contents are not dynamically generated. You can still cache dynamic content, but you must set an appropriate Edge Cache TTL and purge when necessary.
+The most commonly cached items are static content, such as images, videos, css, etc. These are perfect for caching because its contents are not dynamically generated. You can still cache dynamic content, but you must set an appropriate Edge Cache TTL and purge when necessary.
 
 ## Default Nginx Cache Settings
 These are the default cache settings for Nginx used by LightPath. You can change these in your `nginx.conf` file on line 115
