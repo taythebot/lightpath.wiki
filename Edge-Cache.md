@@ -5,8 +5,20 @@ Caching helps you speed up your website by saving responses and serving it direc
 
 ## What to cache?
 
+## Purge Cache
+Clear items from edge cache forcing requests to be forwarded to the origin
+
+* **Custom Purge** - Purge specific items using URLs
+* **Purge All** - Purge all items in zone from edge cache 
+
 ## Cache TTL
+The amount of time a cache item should be stored on an edge server
 
-## Cache Query
+* **Bypass Cache** - Bypass edge cache and pull from origin
+* **Respect Origin** - Use cache-control headers from origin 
 
-## Cache Cookie
+## Sorted Query String
+Sort query strings alphabetically, allowing files with different query string orders to be treated the same 
+
+## Strip Cookies
+Removes the `set-cookie` header from origin server 
